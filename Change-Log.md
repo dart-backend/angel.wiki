@@ -2,8 +2,7 @@
 * Changed Dart SDK requirements for all packages to ">=2.12.0 <3.0.0" to support NNBD. 
 * Updated pretty_logging to 3.0.0
 * Updated angel_http_exception to 3.0.0
-
-* Moved to https://github.com/dukefirehawk/cli
+* Moved angel_cli to https://github.com/dukefirehawk/cli
 
 # 3.0.0 (Non NNBD)
 * Changed Dart SDK requirements for all packages to ">=2.10.0 <3.0.0"
