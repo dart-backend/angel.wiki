@@ -62,4 +62,4 @@
 * Revert packages/validate from version 3.0 to version 2.2
 
 # 2.1.x and below
-* Refer to the original repo at https://github.com/angel-dart before the fork
+* Refer to the original repo at https://github.com/angel-dart
