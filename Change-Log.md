@@ -1,4 +1,5 @@
 # 4.0.0 (NNBD)
+* Branch sdk-2.12.x_nndb
 * Changed Dart SDK requirements for all packages to ">=2.12.0 <3.0.0" to support NNBD. 
 * Updated pretty_logging to 3.0.0
 * Updated angel_http_exception to 3.0.0
@@ -15,6 +16,7 @@
 * Updated angel_configuration to 4.0.0 (In Progress)
 
 # 3.0.0 (Non NNBD)
+* Branch sdk-2.12.x
 * Changed Dart SDK requirements for all packages to ">=2.10.0 <3.0.0"
 * Updated pretty_logging to 2.0.0
 * Updated angel_http_exception to 2.0.0
