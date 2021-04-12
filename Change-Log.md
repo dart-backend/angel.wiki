@@ -12,8 +12,12 @@
 * Added merge_map and updated to 2.0.0 (6/6 tests passed)
 * Added mock_request and updated to 2.0.0 (0/0 tests)
 * Updated angel_framework to 4.0.0 (146/149 tests passed)
-* Updated angel_auth to 4.0.0 (In Progress)
-* Updated angel_configuration to 4.0.0 (In Progress)
+* Updated angel_auth to 4.0.0 (22/32 test passed)
+* Updated angel_configuration to 4.0.0 (6/8 test passed)
+* Updated angel_validate to 4.0.0 (6/7 test passed)
+* Updated json_god to 4.0.0 (13/13 test passed)
+* Updated angel_client to 4.0.0 (6/13 test passed)
+* Updated angel_websocket to 4.0.0 (in progress)
 
 # 3.0.0 (Non NNBD)
 * Branch sdk-2.12.x
