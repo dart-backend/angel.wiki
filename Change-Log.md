@@ -12,12 +12,14 @@
 * Added merge_map and updated to 2.0.0 (6/6 tests passed)
 * Added mock_request and updated to 2.0.0 (0/0 tests)
 * Updated angel_framework to 4.0.0 (146/149 tests passed)
-* Updated angel_auth to 4.0.0 (22/32 test passed)
-* Updated angel_configuration to 4.0.0 (6/8 test passed)
-* Updated angel_validate to 4.0.0 (6/7 test passed)
-* Updated json_god to 4.0.0 (13/13 test passed)
-* Updated angel_client to 4.0.0 (6/13 test passed)
-* Updated angel_websocket to 4.0.0 (in progress)
+* Updated angel_auth to 4.0.0 (22/32 tests passed)
+* Updated angel_configuration to 4.0.0 (6/8 tests passed)
+* Updated angel_validate to 4.0.0 (6/7 tests passed)
+* Updated json_god to 4.0.0 (13/13 tests passed)
+* Updated angel_client to 4.0.0 (6/13 tests passed)
+* Updated angel_websocket to 4.0.0 (2/3 tests passed)
+* Updated angel_test to 4.0.0 (1/1 test passed)
+* Updated jael to 4.0.0 (in progress)
 
 # 3.0.0 (Non NNBD)
 * Branch sdk-2.12.x
@@ -31,13 +33,13 @@
 * Updated angel_framework to 3.0.0
 * Updated angel_auth to 3.0.0
 * Updated angel_configuration to 3.0.0
+* Added and updated json_god to 3.0.0
+* Updated angel_client to 3.0.0
+* Updated angel_websocket to 3.0.0
+* Updated test to 3.0.0
 * Updated jael to 3.0.0
 * Updated jael_preprocessor to 3.0.0
 * Updated validate to 3.0.0
-* Added and updated json_god to 3.0.0
-* Updated angel_client to 3.0.0
-* Updated angel_websocket to 3.0.0 (one issue to be resolved)
-* Updated test to 3.0.0
 * Updated angel_jael to 3.0.0 (Issue with 2 dependencies)
 * Added pub_sub and updated to 3.0.0
 * Updated production to 2.0.0
