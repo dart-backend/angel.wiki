@@ -22,11 +22,14 @@
 * Migrated jael to 4.0.0 (20/20 tests passed)
 * Migrated jael_preprocessor to 3.0.0 (5/5 tests passed)
 * Migrated angel_jael to 4.0.0 (1/1 test passed)
-* Updated pub_sub to 3.0.0 (in progress)
-* Updated production to 2.0.0 (in progress)
-* Updated hot to 3.0.0 (in progress)
-* Updated static to 3.0.0 (in progress)
-* Update basic-sdk-2.12.x_nnbd boilerplate (Target Milestone 1)
+* Migrated pub_sub to 4.0.0 (16/16 tests passed)
+* Migrated production to 3.0.0 (0/0 tests passed)
+* Added html_builder and migrated to 2.0.0 (1/1 tests passed)
+* Migrated hot to 4.0.0 (0/0 tests passed)
+* Added range_header and migrated to 3.0.0 (12/12 tests passed)
+* Migrated static to 4.0.0 (0/0 tests passed)
+* Migrated basic-sdk-2.12.x_nnbd boilerplate (in progress, Milestone 1)
+
 
 # 3.0.0 (Non NNBD)
 * Branch sdk-2.12.x
