@@ -28,8 +28,7 @@
 * Migrated hot to 4.0.0 (0/0 tests passed)
 * Added range_header and migrated to 3.0.0 (12/12 tests passed)
 * Migrated static to 4.0.0 (0/0 tests passed)
-* Migrated basic-sdk-2.12.x_nnbd boilerplate (in progress, Milestone 1)
-
+* Migrated basic-sdk-2.12.x_nnbd boilerplate to 4.0.0 (1/1 tests passed)
 
 # 3.0.0 (Non NNBD)
 * Branch sdk-2.12.x
