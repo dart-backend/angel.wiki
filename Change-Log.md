@@ -28,7 +28,17 @@
 * Migrated hot to 4.0.0 (0/0 tests passed)
 * Added range_header and migrated to 3.0.0 (12/12 tests passed)
 * Migrated static to 4.0.0 (0/0 tests passed)
-* Migrated basic-sdk-2.12.x_nnbd boilerplate to 4.0.0 (1/1 tests passed)
+* Created basic-sdk-2.12.x_nnbd template <= Milestone 1
+* Migrated angel_serialize to 4.0.0 (0/0 test passed)
+* Migrated angel_serialize_generator to 4.0.0 (33/33 tests passed)
+* Migrated angel_orm to 3.0.0 (0/0 tests passed)
+* Migrated angel_migration to 3.0.0 (0/0 tests passed)
+* Added inflection2 and migrated to 1.0.0 (28/32 tests passed)
+* Update angel_orm_generator to 3.0.0 (in progress) 
+* Update angel_migration_runner to 3.0.0 (in progress)
+* Update angel_orm_test to 1.0.0 (in progress)
+* Update angel_orm_postgres to 2.0.0 (in progress)
+* Create orm-sdk-2.12.x template (in progress) <= Milestone 2
 
 # 3.0.0 (Non NNBD)
 * Branch sdk-2.12.x
