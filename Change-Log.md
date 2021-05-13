@@ -10,8 +10,8 @@
 * Migrated angel_container to 3.0.0 (55/55 tests passed)
 * Added merge_map and migrated to 2.0.0 (6/6 tests passed)
 * Added mock_request and migrated to 2.0.0 (0/0 tests)
-* Migrated angel_framework to 4.0.0 (146/149 tests passed)
-* Migrated angel_auth to 4.0.0 (22/32 tests passed)
+* Migrated angel_framework to 4.0.0 (146/150 tests passed)
+* Migrated angel_auth to 4.0.0 (23/30 tests passed)
 * Migrated angel_configuration to 4.0.0 (6/8 testspassed)
 * Migrated angel_validate to 4.0.0 (6/7 tests passed)
 * Migrated json_god to 4.0.0 (13/13 tests passed)
@@ -37,8 +37,8 @@
 * Migrated angel_orm_generator to 4.0.0 (0/0 tests passed) 
 * Migrated angel_migration_runner to 3.0.0 (0/0 tests passed)
 * Migrated angel_orm_test to 3.0.0 (0/0 tests passed)
-* Migrated angel_orm_postgres to 3.0.0 (21/54 tests passed)
-* Create orm-sdk-2.12.x template (in progress) <= Milestone 2 (in progress)
+* Migrated angel_orm_postgres to 3.0.0 (51/54 tests passed)
+* Create orm-sdk-2.12.x boilerplate (in progress) <= Milestone 2
 
 # 3.0.0 (Non NNBD)
 * Branch sdk-2.12.x
