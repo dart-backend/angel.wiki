@@ -1,4 +1,6 @@
 The following list of the migrated packages from Angel to Angel3
+
+````
 * pretty_logging             => angel3_pretty_logging: ^3.0.0 
 * angel_http_exception       => angel3_http_exception: ^3.0.0 
 * code_buffer                => angel3_code_buffer: ^2.0.0 
@@ -11,4 +13,5 @@ The following list of the migrated packages from Angel to Angel3
 * angel_framework            => angel3_framework: ^4.0.0 
 * angel_auth                 => angel3_auth: ^4.0.0 
 * angel_configuration        => angel3_configuration: ^4.0.0 
-* angel_validate             => angel3_validate: ^4.0.0 
+* angel_validate             => angel3_validate: ^4.0.0
+````
