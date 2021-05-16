@@ -1,4 +1,4 @@
-The following list of the migrated packages from Angel to Angel3
+The list of migrated packages from Angel to Angel3
 
 ````
 * pretty_logging             => angel3_pretty_logging: ^3.0.0 
