@@ -6,7 +6,7 @@
 5. Run `dart migrate` to do the migration.
 6. Fix and resolve NNDB related warnings and errors in the code.
 7. Replace all `angel_*` packages in `pubspec.yml` with `angel3_*` equivalent by referring to [Migrated Angel3 Packages](https://github.com/dukefirehawk/angel/wiki/Migrated-Angel3-Packages).
-8. Update import in your project to use `angel3_*` packages.
+8. Fix and resolve import errors in your project by updating them to `angel3_*` packages.
 
 
 
