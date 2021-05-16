@@ -1,3 +1,5 @@
+[![Angel 3 Framework](./logo3.png)](https://angel-dart.dev)
+
 This project is migrating a fork of Angel Framework to work with Dart 2.10.x and above. Dart version below 2.10.x is not supported. For progress of migration please refer to change log
 
 End goal:
