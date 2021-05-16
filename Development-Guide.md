@@ -1,20 +1,30 @@
 Branch: master
-- Stable version of sdk-2.12.x branch
+- Stable version of `angel3` branch
 
-Branch: sdk-2.10.x
-- Support dart 2.10.x only. Use sdk: ">=2.10.0 <2.12.0"
-- Status: Working
-- Notes: Migration completed. Not all plugin packages are tested.
+Branch: angel3 (Active development)
+- Dart version : 2.12.x and above. Use sdk: ">=2.12.0 <3.0.0"
+- Publish      : Yes. See "angel3_" prefix packages.
+- NNDB Support : Yes
+- Status       : Beta
+- Notes        : Basic and ORM templates are working with the core plugins migration completed. Not all plugins are migrated.
 
-Branch: sdk-2.12.x
-- Support dart 2.12.x. Use sdk: ">=2.10.0 <3.0.0"
-- Do not support NNBD 
-- Status: Working
-- Notes: Basic and ORM templates are working with the core plugins migration completed. The remaining add on plugin packages are work in progress.
+Branch: sdk-2.12.x-nnbd (Active development)
+- Dart version : 2.12.x and above. Use sdk: ">=2.12.0 <3.0.0"
+- Publish      : No (Internal use only)
+- NNDB Support : Yes
+- Status       : Beta
+- Notes        : Basic and ORM templates are working with the core plugins migration completed. Not all plugins are migrated.
 
-Branch: sdk-2.12.x-nnbd
-- Support dart 2.12.x. Use sdk: ">=2.12.0 <3.0.0"
-- Support NNBD
-- Status: Not working
-- Notes: To be available once all the dependency libraries that support NNBD are released
+Branch: sdk-2.12.x (Deprecated)
+- Dart version : 2.12.x and above. (sdk: ">=2.10.0 <3.0.0")
+- Publish      : No
+- NNDB Support : No
+- Status       : Beta
+- Notes        : Basic and ORM templates are working with the core plugins migration completed. Not all plugins are migrated.
 
+Branch: sdk-2.10.x (Depreacated)
+- Dart Version : 2.10.x only. (sdk: ">=2.10.0 <2.12.0")
+- Publish      : No
+- NNBD Support : No
+- Status       : Beta
+- Notes        : Migration completed. Not all plugin packages are tested.
