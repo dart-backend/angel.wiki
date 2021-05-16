@@ -2,7 +2,7 @@
 1. Run `dart pub outdated --mode=null-safety`. Make sure all the packages **except** `angel_*` are upgradable.
 2. Check that all `angel_*` packages can be upgraded by referring to [Migrated Angel3 Packages](https://github.com/dukefirehawk/angel/wiki/Migrated-Angel3-Packages).
 3. Update all `angel_*` packages in `pubspec.yml` by referring to [Angel Basic NNDB Starter Template](https://github.com/dukefirehawk/boilerplates/blob/master/pubspec.yaml).
-4. Run `dart pub upgrade --null-safety`.
+4. Run `dart pub upgrade --null-safety` to upgrade the rest of the packages.
 5. Run `dart migrate` to perform the migration.
 6. Fix and resolve NNDB related warnings and errors.
 7. Replace all `angel_*` packages in `pubspec.yml` with `angel3_*` equivalent by referring to [Migrated Angel3 Packages](https://github.com/dukefirehawk/angel/wiki/Migrated-Angel3-Packages).
