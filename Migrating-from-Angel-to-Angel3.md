@@ -6,8 +6,8 @@ An existing Angel project can be upgraded to Angel3 as follows
 5. Run `dart pub upgrade --null-safety`.
 6. Run `dart migrate` to perform the migration.
 7. Fix and resolve NNDB related warnings and errors.
-8. Replace all `Angel` libraries in `pubspec.yml` with `Angel3` equivalent by referring to [Migrated Angel3 Packages](https://github.com/dukefirehawk/angel/wiki/Migrated-Angel3-Packages).
-9. Update import in your project to use 'Angel3' packages.
+8. Replace all `angel_*` packages in `pubspec.yml` with `angel3_*` equivalent by referring to [Migrated Angel3 Packages](https://github.com/dukefirehawk/angel/wiki/Migrated-Angel3-Packages).
+9. Update import in your project to use 'angel3_*' packages.
 
 
 
