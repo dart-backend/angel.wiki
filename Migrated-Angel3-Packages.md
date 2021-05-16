@@ -1,7 +1,7 @@
 The list of migrated packages from Angel to Angel3
 
 ````
-* pretty_logging 		     => angel3_pretty_logging: ^3.0.0 
+* pretty_logging             => angel3_pretty_logging: ^3.0.0 
 * angel_http_exception       => angel3_http_exception: ^3.0.0 
 * code_buffer                => angel3_code_buffer: ^2.0.0 
 * combinator                 => angel3_combinator: ^2.0.0 
