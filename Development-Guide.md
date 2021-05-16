@@ -3,7 +3,7 @@ Branch: master
 
 Branch: angel3 (Active development)
 - Dart version : 2.12.x and above. Use sdk: ">=2.12.0 <3.0.0"
-- Publish      : Yes. See "angel3_" prefix packages.
+- Publish      : Yes. See all packages with `angel3_` prefix on [Pub](https://pub.dev/publishers/dukefirehawk.com/packages).
 - NNDB Support : Yes
 - Status       : Beta
 - Notes        : Basic and ORM templates are working with the core plugins migration completed. Not all plugins are migrated.
