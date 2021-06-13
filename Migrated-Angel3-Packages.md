@@ -32,7 +32,7 @@ The list of migrated packages from Angel to Angel3
 * angel_serialize_generator  => angel3_serialize_generator: ^4.0.0 
 * angel_orm                  => angel3_orm: ^3.0.0-beta.1 
 * angel_migration            => angel3_migration: ^4.0.0.beta.1 
-* inflection2                => inflection3: ^0.5.3+2 (External packages)
+* inflection2                => inflection3: ^0.5.3+2 (External package)
 * angel_orm_generator        => angel3_orm_generator: ^4.0.0.beta.1 
 * angel_migration_runner     => angel3_migration_runner: ^3.0.0 
 * angel_orm_test             => angel3_orm_test: ^3.0.0 
@@ -41,5 +41,15 @@ The list of migrated packages from Angel to Angel3
 * angel_cors                 => angel3_cors: ^4.0.0
 * angel_auth_oauth2          => angel3_auth_oauth2: ^4.0.0
 * angel_oauth2               => angel3_oauth2: ^4.0.0
+* angel_proxy                => angel3_proxy: ^4.0.0
+* angel_file_service         => angel3_file_service: ^4.0.0
+* mustache4dart2             => mustache_template: ^2.0.0 (External package)
+* graphql_parser             => graphql_parser2: ^2.0.0
+* graphql_schema             => graphql_schema2: ^2.0.0
+* graphql_server             => graphql_server2: ^2.0.0
+* graphql_generator          => graphql_generator2: ^2.0.0
+* data_loader                => graphql_data_loader: ^2.0.0
+* angel_graphql              => angel3_proxy: ^2.0.0
+
 
 ````
