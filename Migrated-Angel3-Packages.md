@@ -34,9 +34,9 @@ The list of migrated packages from Angel to Angel3
 * angel_migration            => angel3_migration: ^4.0.0.beta.1 
 * inflection2                => inflection3: ^0.5.3+2 (External package)
 * angel_orm_generator        => angel3_orm_generator: ^4.0.0.beta.1 
-* angel_migration_runner     => angel3_migration_runner: ^3.0.0 
-* angel_orm_test             => angel3_orm_test: ^3.0.0 
-* angel_orm_postgres         => angel3_orm_postgres: ^3.0.0
+* angel_migration_runner     => angel3_migration_runner: ^3.0.0.beta.1 
+* angel_orm_test             => angel3_orm_test: ^3.0.0-beta.1 
+* angel_orm_postgres         => angel3_orm_postgres: ^3.0.0-beta.1
 * angel_cache                => angel3_cache: ^4.0.0
 * angel_cors                 => angel3_cors: ^4.0.0
 * angel_auth_oauth2          => angel3_auth_oauth2: ^4.0.0
