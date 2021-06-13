@@ -1,5 +1,5 @@
 # 4.0.0 (Angel 3)
-* Published all packages with `angel3_` prefix
+* Updated and published all "NNBD" ported packages with `angel3_` prefix to https://pub.dev
 * Moved angel_cli package to https://github.com/dukefirehawk/angel3-cli
 * Moved Graphql packages to https://github.com/dukefirehawk/graphql_dart
 * Updated User Guide at https://angel3-docs.dukefirehawk.com
