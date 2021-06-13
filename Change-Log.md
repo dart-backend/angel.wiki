@@ -3,7 +3,7 @@
 * Changed Dart SDK requirements for all packages to ">=2.12.0 <3.0.0" to support NNBD. 
 * Migrated pretty_logging to 3.0.0 (0/0 tests passed)
 * Migrated angel_http_exception to 3.0.0 (0/0 tests passed)
-* Moved angel_cli to https://github.com/dukefirehawk/cli (Not migrated yet)
+* Moved angel_cli to 3.0.0.beta.2 (0/0 tests passed)
 * Added code_buffer and migrated to 2.0.0 (16/16 tests passed)
 * Added combinator and migrated to 2.0.0 (16/16 tests passed)
 * Migrated angel_route to 5.0.0 (35/35 tests passed)
@@ -13,7 +13,7 @@
 * Added mock_request and migrated to 2.0.0 (0/0 tests)
 * Migrated angel_framework to 4.0.0 (149/150 tests passed)
 * Migrated angel_auth to 4.0.0 (25/30 tests passed)
-* Migrated angel_configuration to 4.0.0 (6/8 testspassed)
+* Migrated angel_configuration to 4.0.0 (6/8 tests passed)
 * Migrated angel_validate to 4.0.0 (6/7 tests passed)
 * Migrated json_god to 4.0.0 (13/13 tests passed)
 * Migrated angel_client to 4.0.0 (6/13 tests passed)
@@ -44,6 +44,13 @@
 * Migrated angel_auth_cache to 4.0.0 (0/7 tests passed)
 * Migrated angel_auth_cors to 4.0.0  (10/15 tests passed)
 * Migrated angel_oauth2 to 4.0.0 (17/25 tests passed)
+* Migrated angel_file_service to 4.0.0 (6/6 tests passed)
+* Migrated graphql_parser to 2.0.0 (55/55 tests passed)
+* Migrated graphql_schema to 2.0.0 (34/35 tests passed)
+* Migrated graphql_server to 2.0.0 (9/10 tests passed)
+* Migrated graphql_generator to 2.0.0 (0/0 tests passed)
+* Migrated data_loader to 2.0.0 (7/7 tests passed)
+* Migrated angel_graphql to 2.0.0 (0/0 tests passed)
 
 # 3.0.0 (Non NNBD)
 * Branch sdk-2.12.x
