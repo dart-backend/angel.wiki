@@ -48,8 +48,8 @@ The list of migrated packages from Angel to Angel3
 * graphql_schema             => graphql_schema2: ^2.0.0
 * graphql_server             => graphql_server2: ^2.0.0
 * graphql_generator          => graphql_generator2: ^2.0.0
-* data_loader                => graphql_data_loader: ^2.0.0
-* angel_graphql              => angel3_proxy: ^2.0.0
+* data_loader                => graphql_data_loader2: ^2.0.0
+* angel_graphql              => angel3_graphql: ^2.0.0
 * angel_cli                  => angel3_cli: ^3.0.0-beta.1
 
 ````
