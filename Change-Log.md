@@ -1,12 +1,10 @@
-# 4.0.0 (Angel 3)
+# 4.0.0
 * Updated and published all "NNBD" ported packages with `angel3_` prefix to https://pub.dev
 * Moved angel_cli package to https://github.com/dukefirehawk/angel3-cli
 * Moved Graphql packages to https://github.com/dukefirehawk/graphql_dart
 * Updated User Guide at https://angel3-docs.dukefirehawk.com
 * Updated Examples at https://github.com/dukefirehawk/angel3-examples
 * Updated Boilerplates at https://github.com/dukefirehawk/boilerplates
-
-# 4.0.0 (NNBD)
 * Changed Dart SDK requirements for all packages to ">=2.12.0 <3.0.0" to support NNBD. 
 * Migrated pretty_logging to 3.0.0 (0/0 tests passed)
 * Migrated angel_http_exception to 3.0.0 (0/0 tests passed)
