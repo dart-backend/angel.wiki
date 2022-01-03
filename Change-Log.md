@@ -1,3 +1,7 @@
+# 5.0.0
+
+* Upgrade min SDK to 2.15.0 
+
 # 4.1.x
 
 * Refactored the framework internal to use [Belatuk Common Utilities](<https://github.com/dart-backend/belatuk-common-utilities>)
