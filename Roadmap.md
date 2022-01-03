@@ -1,5 +1,14 @@
 # Short Term Goal
-* Migrate all packages to support NNBD
+
+* Fix reported bugs
+* ORM for MySQL and MariaDB
+* Hot reload view templates
+* More and better examples
+* Improved developer guide
 
 # Long Term Goal
-* A solid and stable backend framework for Dart
+
+* Better reflection support
+* Integrate Angular Dart (hot reload)
+* Performance
+* Security
