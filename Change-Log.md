@@ -1,8 +1,8 @@
-# 5.x.x
+## 5.x.x
 
 * Upgrade min SDK to 2.15.0 
 
-# 4.1.x
+## 4.1.x
 
 * Refactored the framework internal to use [Belatuk Common Utilities](<https://github.com/dart-backend/belatuk-common-utilities>)
 * Updated to use `lints` linter
@@ -14,7 +14,7 @@
 * Fixed CLI
 * Fixed failed test cases
 
-# 4.0.0
+## 4.0.0
 * Updated and published all "NNBD" ported packages with `angel3_` prefix to https://pub.dev
 * Moved angel_cli package to https://github.com/dukefirehawk/angel3-cli
 * Moved Graphql packages to https://github.com/dukefirehawk/graphql_dart
@@ -94,7 +94,7 @@
 * Migrated user_agent to 2.0.0 (0/0 tests passed)
 * Migrated angel_user_agent to 2.0.0 (0/0 tests passed)
 
-# 3.0.0 (Non NNBD)
+## 3.0.0 (Non NNBD)
 * Branch sdk-2.12.x
 * Changed Dart SDK requirements for all packages to ">=2.10.0 <3.0.0"
 * Updated pretty_logging to 2.0.0 (0/0 tests passed)
@@ -137,11 +137,11 @@
 * Updated angel_eventsource to 2.0.0 (use a fork of eventsource)
 * Updated angel_auth_twitter to 3.0.0 (use a fork of twitter and oauth)
 
-# 2.2.0
+## 2.2.0
 * Changed Dart SDK requirements for all packages to ">=2.10.0 <2.12.0"
 * Upgraded 3rd party libraries to the latest version prior to dart 2.12
 * Fixed broken code due to 3rd party libraries update
 * Revert packages/validate from version 3.0 to version 2.2
 
-# 2.1.x and below
+## 2.1.x and below
 * Refer to the original repo at https://github.com/angel-dart
