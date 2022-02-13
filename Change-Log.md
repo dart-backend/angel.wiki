@@ -1,6 +1,6 @@
 ## 6.x.x
 
-* Upgrade min SDK to 2.15.0
+* Upgraded min Dart SDK to 2.15.0
 
 ## 5.x.x
 
