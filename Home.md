@@ -3,7 +3,7 @@
 ## [2022]
 Development Plan
 * Upgrade min SDK to 2.15.x. This will enable `Angel3 framework` to take advantage of the new features in the SDK for better code maintenance, security and performance.
-* Synchronize all packages to version 5.x.x for easy identification of the packages
+* Synchronize all packages to version 6.x.x for easy identification of the packages. Skipped version 5.x.x.
 * Release `Angel3 ORM for MySQL`
 * Replace usage of `dart:mirror`with alternative solution
 * Performance Tuning
