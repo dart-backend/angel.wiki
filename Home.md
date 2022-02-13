@@ -1,7 +1,7 @@
 ![Angel 3 Framework](https://github.com/dukefirehawk/angel/blob/master/logo3.png)
 
-[2022]
+## [2022]
 All angel3 packages will be moved to SDK 2.15.x. These will enable Angel3 framework to take advantage of the new features in the SDK for better code maintenance, security and performance.
 
-[2021]
+## [2021]
 This project is a fork of Angel Framework migrated to support Dart 2.12.x with null safety. Dart version below 2.12.x is not supported. The migrated packages are published with `angel3_` prefix since the original version has been archived. For the status of the migrated packages, please check out the change log. The goal is to have a fully production ready Angel3 framework on SDK 2.12.x or later.
