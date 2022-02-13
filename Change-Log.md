@@ -1,10 +1,10 @@
 ## 6.x.x
 
-* Upgraded min Dart SDK to 2.15.0
+* Updated to min Dart SDK 2.15.0
 
 ## 5.x.x
 
-* No release. Skipped in order to synchronize all the core packages to the same major versions
+* No release. Skipped in order to synchronize all the core packages to the same major versions.
 
 ## 4.1.x
 
