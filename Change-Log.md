@@ -1,6 +1,6 @@
 ## 6.x.x
 
-* Upgrade all packages to min Dart SDK 2.15.0
+* Upgrade all packages to min Dart SDK 2.15.0 to take advantage of the new features
 
 ## 5.x.x
 
