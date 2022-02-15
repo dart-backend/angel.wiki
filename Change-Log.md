@@ -4,7 +4,7 @@
 
 ## 5.x.x
 
-* No release. Skipped in order to synchronize all the core packages to the same major versions.
+* Skipped release. Since `angel3_route` is already on 5.x.x, will skip this version in order to synchronize all the packages to have matching major version, i.e. 6.x.x, 7.x.x etc for min Dart SDK upgrade.  
 
 ## 4.1.x
 
