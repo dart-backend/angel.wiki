@@ -1,17 +1,17 @@
 ![Angel 3 Framework](https://github.com/dukefirehawk/angel/blob/master/logo3.png)
 
 ## [2022]
-Development Plan
-* Upgrade min SDK to 2.16.x. This will enable `Angel3 framework` to take advantage of the new features in the SDK for better code maintenance, security and performance.
-* Synchronize all packages to version 6.x.x for easy identification of the packages. Skipped version 5.x.x.
-* Release `Angel3 ORM for MySQL`
-* Replace usage of `dart:mirror`with alternative solution
+### Development
 * Performance Tuning
+* Resolve `angel_orm_mysql` pending issues
+  * Handle Blob data type with both MariaDB 10.2.x and MySQL 8.x
+  * Resolve datetime/timezone issue with MySQL 8.x
+* Refactor `dart:mirror` dependencies
 
-Release Plan
-* Version 6.0.0 in first quarter
-  * min SDK 2.16.x
-  * Fixes for `angel3_orm_mysql`
+### Released
+* 6.0.0
+  * Updated to SDK 2.16.x
+  * Updated `angel3_orm_mysql` to support MariaDB 10.2.x and MySQL 8.x
   * Default logger 
 
 ## [2021]
