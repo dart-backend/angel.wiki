@@ -10,7 +10,7 @@ Development Plan
 
 Release Plan
 * Version 6.0.0 in first quarter
-  * min SDK 2.15.x
+  * min SDK 2.16.x
   * Fixes for `angel3_orm_mysql`
   * Default logger 
 
