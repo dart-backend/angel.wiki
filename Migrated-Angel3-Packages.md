@@ -1,32 +1,37 @@
 The list of migrated packages from Angel to Angel3
 
-````
+Migrated to `belatuk_common_utilities`
+```
 * pretty_logging             => belatuk_pretty_logging: ^3.0.0 
-* angel_http_exception       => angel3_http_exception: ^3.0.0 
 * code_buffer                => belatuk_code_buffer: ^4.0.0
 * combinator                 => balatuk_combinator: ^2.0.0 
+* merge_map                  => belatuk_merge_map: ^3.0.0 
+* json_god                   => belatuk_json_serializer: ^4.0.0 
+* symbol_table               => belatuk_symbol_table: ^3.0.0 
+* pub_sub                    => belatuk_pub_sub: ^4.0.0 
+* html_builder               => belatuk_html_builder: ^3.0.0 
+* range_header               => belatuk_range_header: ^4.0.0 
+
+```
+
+````
+* angel_http_exception       => angel3_http_exception: ^3.0.0 
 * angel_route                => angel3_route: ^5.0.0 
 * angel_model                => angel3_model: ^3.0.0 
 * angel_container            => angel3_container: ^3.0.0 
-* merge_map                  => belatuk_merge_map: ^3.0.0 
 * mock_request               => angel3_mock_request: ^2.0.0 
 * angel_framework            => angel3_framework: ^4.0.0 
 * angel_auth                 => angel3_auth: ^4.0.0 
 * angel_configuration        => angel3_configuration: ^4.0.0 
 * angel_validate             => angel3_validate: ^4.0.0 
-* json_god                   => belatuk_json_serializer: ^4.0.0 
 * angel_client               => angel3_client: ^4.0.0 
 * angel_websocket            => angel3_websocket: ^4.0.0 
 * angel_test                 => angel3_test: ^4.0.0 
-* symbol_table               => belatuk_symbol_table: ^3.0.0 
 * jael                       => jael3: ^4.0.0 
 * jael_preprocessor          => jael3_preprocessor: ^3.0.0 
 * angel_jael                 => angel3_jael: ^4.0.0 
-* pub_sub                    => belatuk_pub_sub: ^4.0.0 
 * production                 => angel3_production: ^3.0.0 
-* html_builder               => belatuk_html_builder: ^3.0.0 
 * hot                        => angel3_hot: ^4.0.0 
-* range_header               => belatuk_range_header: ^4.0.0 
 * static                     => angel3_static: ^4.0.0 
 * angel_serialize            => angel3_serialize: ^4.0.0 
 * angel_serialize_generator  => angel3_serialize_generator: ^4.0.0 
