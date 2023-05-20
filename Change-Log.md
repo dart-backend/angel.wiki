@@ -1,3 +1,7 @@
+## 8.x.x
+
+* Upgrade all packages to min Dart SDK 3.0.0 to take advantage of the new features
+
 ## 7.x.x
 
 * Upgrade all packages to min Dart SDK 2.17.0 to take advantage of the new features
