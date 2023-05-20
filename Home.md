@@ -17,7 +17,6 @@
 * 7.0.0
   * Require Dart >= 2.17.x
 
-### Released
 * 6.0.0
   * Require Dart >= 2.16.x
   * Updated `angel3_orm_mysql` to support MariaDB 10.2.x and MySQL 8.x
