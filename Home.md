@@ -2,18 +2,20 @@
 
 ## [2023]
 ### TODO
-* Support Dart 3
-* Performance Tuning
 * Resolve `angel_orm_mysql` pending issues
   * Handle Blob data type with both MariaDB 10.2.x and MySQL 8.x
   * Resolve datetime/timezone issue with MySQL 8.x
 * Refactor `dart:mirror` dependencies
 
 ### Development
+* Performance Tuning
+* ORM
+* OAuth2
+
+### Released
 * 8.0.0
   * Require Dart >= 3.0.0
 
-### Released
 * 7.0.0
   * Require Dart >= 2.17.x
 
