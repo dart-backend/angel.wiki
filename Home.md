@@ -14,7 +14,7 @@
 
 ### Released
 * 8.0.0
-  * Require Dart >= 3.0.0
+  * Require Dart >= 3.0.x
 
 * 7.0.0
   * Require Dart >= 2.17.x
