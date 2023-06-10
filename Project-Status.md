@@ -1,8 +1,5 @@
 Branch: master
-- Published packages of Angel3 with `angel3_`prefix
-
-Branch: feature/v8
-- Ongoing work to upgrade Angel3 to Dart SDK 3.0.0
+- Latest published code
 
 Branch: feature/xxx
 - Feature enhancement for Angel3 (to be merged into `master` branch once completed)
